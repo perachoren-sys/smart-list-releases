@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "0.6.1",
-  "url": "https://github.com/perachoren-sys/smart-list-releases/raw/main/SmartList-0.6.1.apk",
-  "notes": "עדכונים אוטומטיים בתוך האפליקציה"
+  "versionCode": 11,
+  "versionName": "0.7.0",
+  "url": "https://github.com/perachoren-sys/smart-list-releases/raw/main/SmartList-0.7.0.apk",
+  "notes": "חדש: כפתור 'התחלת קנייה' שמזהה את החנות לפי מיקום, ושאלה 'סיימת את הקנייה?' כשיוצאים מהחנות. החיפוש נשאר אחרי הוספה, הוספה תוך כדי קנייה חוזרת לרשימה, וחלון עריכת פריט לא נסגר בהחלקה."
 }
