@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "0.7.0",
-  "url": "https://github.com/perachoren-sys/smart-list-releases/raw/main/SmartList-0.7.0.apk",
-  "notes": "חדש: כפתור 'התחלת קנייה' שמזהה את החנות לפי מיקום, ושאלה 'סיימת את הקנייה?' כשיוצאים מהחנות. החיפוש נשאר אחרי הוספה, הוספה תוך כדי קנייה חוזרת לרשימה, וחלון עריכת פריט לא נסגר בהחלקה."
+  "versionCode": 12,
+  "versionName": "0.8.0",
+  "url": "https://github.com/perachoren-sys/smart-list-releases/raw/main/SmartList-0.8.0.apk",
+  "notes": "חדש: במסך 'המוצרים שלי' יש סינון 'חסרים פרטים' למוצרים חדשים שנוספו דרך Claude, כדי להשלים להם חנות, קטגוריה ושאר הפרטים."
 }
