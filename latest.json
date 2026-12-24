@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "0.8.0",
-  "url": "https://github.com/perachoren-sys/smart-list-releases/raw/main/SmartList-0.8.0.apk",
-  "notes": "חדש: במסך 'המוצרים שלי' יש סינון 'חסרים פרטים' למוצרים חדשים שנוספו דרך Claude, כדי להשלים להם חנות, קטגוריה ושאר הפרטים."
+  "versionCode": 14,
+  "versionName": "0.10.0",
+  "url": "https://github.com/perachoren-sys/smart-list-releases/raw/main/SmartList-0.10.0.apk",
+  "notes": "חדש: מעקב תרופות עם מלאי, רכישה והתראה יומית לפני שתרופה נגמרת. בנוסף: סימון פריטים וקטגוריות לכל סוג חנות, ובחירת סוג בכל מקום שיוצרים בו חנות."
 }
