@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "0.10.0",
-  "url": "https://github.com/perachoren-sys/smart-list-releases/raw/main/SmartList-0.10.0.apk",
-  "notes": "חדש: מעקב תרופות עם מלאי, רכישה והתראה יומית לפני שתרופה נגמרת. בנוסף: סימון פריטים וקטגוריות לכל סוג חנות, ובחירת סוג בכל מקום שיוצרים בו חנות."
+  "versionCode": 15,
+  "versionName": "0.11.0",
+  "url": "https://github.com/perachoren-sys/smart-list-releases/raw/main/SmartList-0.11.0.apk",
+  "notes": "חדש בתרופות: \"שינוי בנטילה\". אם שכחת, דילגת או לקחת כמות אחרת, או אם המינון השתנה לתקופה, מסמנים והמלאי מתעדכן. אין צורך לעדכן כל יום."
 }
