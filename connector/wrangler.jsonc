@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "smart-list",
+  "main": "dist/index.js",
+  "no_bundle": true,
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": { "directory": "public" },
+  // Your connection code, from Smart List: Settings > My connections > Copy my connection code.
+  "vars": { "SMARTLIST_PROJECT": "" },
+  "kv_namespaces": [{ "binding": "OAUTH_KV" }],
+  "observability": { "enabled": true }
+}
